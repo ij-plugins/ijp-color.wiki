@@ -4,4 +4,4 @@
 
 [Color Calculator]: Color-Calculator
 [Color Calibrator]: Color-Calibrator
-[Color Chart ROI Tool]: [Color-Chart-ROI-Tool]
+[Color Chart ROI Tool]: Color-Chart-ROI-Tool
