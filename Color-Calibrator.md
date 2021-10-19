@@ -3,7 +3,7 @@ Color calibrates images using a color chart. Supported charts:
 * GretagMacbeth ColorChecker
 * X-Rite Passport
 * Image Science Associates ColorGauge
-* A [custom color chart] - provide your own L*a*b* values and number of chips (rows and columns)
+* A [Custom Color Chart] - provide your own L\*a\*b\* values and number of chips (rows and columns)
 
 Supports 8, 16, 32 bit per channel color images, including raw.
 
@@ -11,17 +11,17 @@ Supports 8, 16, 32 bit per channel color images, including raw.
 
 ## Features
 
-* Build-in and custom color charts
+* Build-in and [custom][Custom Color Chart] color charts
 * Interactive placement of color chart (select 4 corners using polygon selection)
 * Custom chip margin
 * Render colors of the reference chart and display reference values
-* Exclude some chips from use in calibration
+* [Exclude some chips][Select Enabled Chips] from use in calibration
 * Assume that input image is in linear XYZ (for instance, raw image) or non-linear (sRGB) color space
 * 6 mapping options (linear, linear cross-band, quadratic, quadratic cross-band, cubic, cubic-cross band)
 * Automatic computation of the best reference and mapping method ("Suggest Options")
 * Displays detailed information about the correction, including errors for each chip, and correction fit scatter plots ("Show extra info")
 * Apply calibration to other images
-* Batch color calibration using ImageJ scripting languages, like JavaScript.
+* [Batch color calibration][Batch Color Calibration] using ImageJ scripting languages, like JavaScript.
 
 ## Usage
 
@@ -42,3 +42,8 @@ Assuming that you have an image with one of the supported color charts listed ab
 7. Compute calibration using "Calibrate" button
 
 8. Optional, you can apply computed calibration to another image. Select that image and click "Calibrate". This is useful when you have two images captured under the same condition, one containing a color chart and the other without a chart.
+
+
+[Custom Color Chart]: Custom-Color-Chart.md
+[Select Enabled Chips]: Select-Enabled-Chips.md
+[Batch Color Calibration]: Batch-Color-Calibration.md
