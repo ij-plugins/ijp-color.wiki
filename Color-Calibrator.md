@@ -21,6 +21,7 @@ Supports 8, 16, 32 bit per channel color images, including raw.
 * Automatic computation of the best reference and mapping method ("Suggest Options")
 * Displays detailed information about the correction, including errors for each chip, and correction fit scatter plots ("Show extra info")
 * Apply calibration to other images
+* [Batch Apply] color calibration to a directory of images
 * [Batch color calibration][Batch Color Calibration] using ImageJ scripting languages, like JavaScript.
 
 ## Usage
@@ -46,4 +47,5 @@ Assuming that you have an image with one of the supported color charts listed ab
 
 [Custom Color Chart]: Custom-Color-Chart
 [Select Enabled Chips]: Select-Enabled-Chips
+[Batch Apply]: Calibrator-Batch-Apply
 [Batch Color Calibration]: Batch-Color-Calibration
