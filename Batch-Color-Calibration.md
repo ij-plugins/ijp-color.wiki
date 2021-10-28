@@ -96,5 +96,8 @@ function correct(recipe, srcImageFile, dstDir) {
     dstFile = new File(dstDir, srcImageFile.getName());
     IJ.save(img, dstFile.getCanonicalPath());
 }
-
 ```
+
+For an alternate way of doing batch correction using a script see [Calibrator Batch Apply].
+
+[Calibrator Batch Apply]: Calibrator-Batch-Apply.md
