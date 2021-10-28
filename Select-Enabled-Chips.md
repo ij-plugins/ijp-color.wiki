@@ -6,5 +6,5 @@ chart type as "Custom" then click on "Select Chips". You will see a table with c
 In the example above a chip called "Cyan" has a negative sRGB color reference for red and may not be suitable for computing calibration mapping.
 
 
-[Color Calibrator]: Color-Calibrator.md
+[Color Calibrator]: Color-Calibrator
 

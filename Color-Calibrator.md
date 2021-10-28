@@ -44,6 +44,6 @@ Assuming that you have an image with one of the supported color charts listed ab
 8. Optional, you can apply computed calibration to another image. Select that image and click "Calibrate". This is useful when you have two images captured under the same condition, one containing a color chart and the other without a chart.
 
 
-[Custom Color Chart]: Custom-Color-Chart.md
-[Select Enabled Chips]: Select-Enabled-Chips.md
-[Batch Color Calibration]: Batch-Color-Calibration.md
+[Custom Color Chart]: Custom-Color-Chart
+[Select Enabled Chips]: Select-Enabled-Chips
+[Batch Color Calibration]: Batch-Color-Calibration

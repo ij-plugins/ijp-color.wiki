@@ -14,7 +14,7 @@ Blue Sky,   50.690, -2.090, -21.750
 **Note**: you can further customize the chart by [selecting][Select Enabled Chips] which chips ere enabled for computing calibration mapping. 
 
 
-[Color Calibrator]: Color-Calibrator.md
-[Select Enabled Chips]: Select-Enabled-Chips.md
+[Color Calibrator]: Color-Calibrator
+[Select Enabled Chips]: Select-Enabled-Chips
 
 

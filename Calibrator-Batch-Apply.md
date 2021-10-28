@@ -13,5 +13,5 @@
 
 For an alternate way of doing batch correction using a script see [Batch Color Calibration].
 
-[Color Calibrator]: Color-Calibrator.md
-[Batch Color Calibration]: Batch-Color-Calibration.md
+[Color Calibrator]: Color-Calibrator
+[Batch Color Calibration]: Batch-Color-Calibration

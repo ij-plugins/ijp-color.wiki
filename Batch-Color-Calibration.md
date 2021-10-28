@@ -100,4 +100,4 @@ function correct(recipe, srcImageFile, dstDir) {
 
 For an alternate way of doing batch correction using a script see [Calibrator Batch Apply].
 
-[Calibrator Batch Apply]: Calibrator-Batch-Apply.md
+[Calibrator Batch Apply]: Calibrator-Batch-Apply
