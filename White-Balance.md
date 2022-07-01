@@ -1,6 +1,6 @@
 Performs White Balance of an RGB image.
 Requires selection of a area with an expected neutral/gray color, preferably light gray.
-Avoid areas with clipped values (255).
+Avoid areas with color intensity is saturated (has maximum value), those may look white.
 
 The white balance is performed by multiplying the green and blue channel in such a way that the average in the selected
 ROI will have red and blue channel equal to the green channel.
