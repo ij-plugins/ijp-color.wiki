@@ -1,0 +1,9 @@
+#!/bin/bash
+
+MAXIMUM_MEMORY=4g
+
+DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
+
+cd "$DIR"
+
+jre/bin/java -Xmx$MAXIMUM_MEMORY -cp "plugins/ij-plugins/*":Contents/Java/ij.jar ij.ImageJ
